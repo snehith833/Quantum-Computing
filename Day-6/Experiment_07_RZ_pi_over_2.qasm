@@ -1,0 +1,10 @@
+OPENQASM 3.0;
+include "stdgates.inc";
+
+qubit[1] q;
+bit[1] c;
+
+// RZ rotates phase around the vertical (Z) axis.
+rz(pi / 2) q[0];
+
+// c[0] = measure q[0];
